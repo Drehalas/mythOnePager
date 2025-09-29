@@ -1,0 +1,21 @@
+{
+  "name": "MYTH.OS - Human-Like AI Twitter Automation",
+  "short_name": "MYTH.OS",
+  "description": "Focus on creating, we handle the conversations. AI-powered replies that sound human, work 24/7 and never miss an important interaction.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/logo.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
